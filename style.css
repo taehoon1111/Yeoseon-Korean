@@ -1,0 +1,88 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Noto Serif KR', 'Georgia', serif;
+  background: #fff;
+  color: #222;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+header {
+  border-bottom: 2px solid #222;
+  padding-bottom: 16px;
+  margin-bottom: 32px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* 목차 */
+#toc {
+  margin-bottom: 48px;
+}
+
+#toc h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+#toc ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+
+#toc a {
+  font-size: 0.95rem;
+  color: #444;
+  text-decoration: none;
+}
+
+#toc a:hover {
+  text-decoration: underline;
+}
+
+/* 시 */
+.poem {
+  margin-bottom: 64px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid #ddd;
+}
+
+.poem:last-child {
+  border-bottom: none;
+}
+
+.poem-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.poem-author {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.poem-body {
+  font-size: 1rem;
+  line-height: 2;
+  color: #333;
+}
+
+.stanza {
+  margin-bottom: 1.4em;
+}
+
+.stanza:last-child {
+  margin-bottom: 0;
+}
